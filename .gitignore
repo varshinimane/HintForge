@@ -1,0 +1,38 @@
+# ============================================================
+# HintForge .gitignore
+# ============================================================
+
+# IMPORTANT: Never commit your .env file (contains API keys!)
+.env
+
+# Maven build output
+target/
+*.class
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# VS Code
+.vscode/
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Spring Boot packaged jar
+*.jar
+!.mvn/wrapper/maven-wrapper.jar

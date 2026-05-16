@@ -1,0 +1,101 @@
+### HintForge API - Sample Requests
+### Use this file with IntelliJ HTTP Client or any REST client (Postman, curl)
+
+# ============================================================
+# 1. Health Check
+# ============================================================
+
+GET http://localhost:8080/api/hints/health
+Accept: application/json
+
+###
+
+# ============================================================
+# 2. Generate Hints - Two Sum (Easy)
+# ============================================================
+
+POST http://localhost:8080/api/hints/generate
+Content-Type: application/json
+
+{
+  "title": "Two Sum",
+  "difficulty": "Easy",
+  "problemStatement": "Given an array of integers nums and an integer target, return indices of the two numbers such that they add up to target. You may assume that each input would have exactly one solution, and you may not use the same element twice. You can return the answer in any order."
+}
+
+###
+
+# ============================================================
+# 3. Generate Hints - Longest Substring Without Repeating Characters (Medium)
+# ============================================================
+
+POST http://localhost:8080/api/hints/generate
+Content-Type: application/json
+
+{
+  "title": "Longest Substring Without Repeating Characters",
+  "difficulty": "Medium",
+  "problemStatement": "Given a string s, find the length of the longest substring without repeating characters. A substring is a contiguous non-empty sequence of characters within a string."
+}
+
+###
+
+# ============================================================
+# 4. Generate Hints - Climbing Stairs (Easy - DP)
+# ============================================================
+
+POST http://localhost:8080/api/hints/generate
+Content-Type: application/json
+
+{
+  "title": "Climbing Stairs",
+  "difficulty": "Easy",
+  "problemStatement": "You are climbing a staircase. It takes n steps to reach the top. Each time you can either climb 1 or 2 steps. In how many distinct ways can you climb to the top?"
+}
+
+###
+
+# ============================================================
+# 5. Generate Hints - Binary Tree Level Order Traversal (Medium)
+# ============================================================
+
+POST http://localhost:8080/api/hints/generate
+Content-Type: application/json
+
+{
+  "title": "Binary Tree Level Order Traversal",
+  "difficulty": "Medium",
+  "problemStatement": "Given the root of a binary tree, return the level order traversal of its nodes' values (i.e., from left to right, level by level)."
+}
+
+###
+
+# ============================================================
+# 6. Validation Error Test - Missing title
+# ============================================================
+
+POST http://localhost:8080/api/hints/generate
+Content-Type: application/json
+
+{
+  "title": "",
+  "difficulty": "Easy",
+  "problemStatement": "Some problem statement."
+}
+
+###
+
+# ============================================================
+# 7. Validation Error Test - Invalid difficulty
+# ============================================================
+
+POST http://localhost:8080/api/hints/generate
+Content-Type: application/json
+
+{
+  "title": "Two Sum",
+  "difficulty": "SuperHard",
+  "problemStatement": "Some problem statement."
+}
+
+###
